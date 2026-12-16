@@ -49,7 +49,7 @@ Building practical applications and exploring software engineering concepts.
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/anagha-chithra
-- LinkedIn: Add your LinkedIn URL
+- LinkedIn: https://www.linkedin.com/in/anagha-p005/
 
 ---
 
